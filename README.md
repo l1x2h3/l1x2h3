@@ -47,7 +47,11 @@ My research sits at the intersection of advanced artificial intelligence, high-p
 *   **Link:** [Findings of the {A}ssociation for {C}omputational {L}inguistics: {IJCNLP}-{AACL} 2026](https://aclanthology.org/2026.findings-aacl.86/)
 
 **4. Caster: Cost-Aware Selection of BTOR2 Verifiers**
-*   **Venue:** *The 12th International Symposium on Dependable Software Engineering Theories, Tools and Applications*, 2026.
+*   **Venue:** *The 12th International Symposium on Dependable Software Engineering Theories, Tools and Applications*, 2026. In 2026.10.15
+
+**5. LLMs in Software Vulnerability Detection: A Systematic Literature Review of Approaches, Challenges, and Future Directions**
+*   **Venue:** *Engineered Science*. In 2026.11.27
+
 ---
 
 ## 💻 Skills

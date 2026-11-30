@@ -51,6 +51,7 @@ My research sits at the intersection of advanced artificial intelligence, high-p
 
 **5. LLMs in Software Vulnerability Detection: A Systematic Literature Review of Approaches, Challenges, and Future Directions**
 *   **Venue:** *Engineered Science*. In 2026.11.27
+*   **Link:** [Engineered Science](https://www.espublisher.com/journals/articledetails/2652/)
 
 ---
 
